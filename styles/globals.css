@@ -1,0 +1,15 @@
+/* styles/globals.css - small global tweaks */
+html, body, #__next {
+    height: 100%;
+  }
+  
+  body {
+    padding: 18px;
+    background: #f8f9fa; /* light gray background to highlight cards */
+  }
+  
+  /* small helper to ensure main content is not flush to top */
+  .container {
+    padding-top: 12px;
+  }
+  
